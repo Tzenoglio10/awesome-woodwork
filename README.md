@@ -230,6 +230,7 @@ Community‑recommended jig guides:
 ### Optimization
 
 * **CutList Optimizer** — nest parts, manage grain direction, minimize waste.
+* [**Baseboard Cut Sheet**](https://cutlist-andrew-master.deed.page/baseboard.html?lang=en) — subtract a doorway from a rectangular room and print the cuts and offcuts for each stock length. Free, in millimetres or fractional inches.
 
 > For the full list, see: **Calculator Resources**.
 
