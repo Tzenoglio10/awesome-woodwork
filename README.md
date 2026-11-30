@@ -230,6 +230,7 @@ Community‑recommended jig guides:
 ### Optimization
 
 * **CutList Optimizer** — nest parts, manage grain direction, minimize waste.
+* **[WoodCutCalc](https://woodcutcalc.com/)** — browser-based 2D guillotine cut list calculator for 4x8 plywood, MDF, and lumber with blade kerf, grain lock, and fractional-inch/metric toggle.
 
 > For the full list, see: **Calculator Resources**.
 
