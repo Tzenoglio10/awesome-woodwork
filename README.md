@@ -230,6 +230,7 @@ Community‑recommended jig guides:
 ### Optimization
 
 * **CutList Optimizer** — nest parts, manage grain direction, minimize waste.
+* **[PanelCutList](https://panelcutlist.com/)** — free, zero-login browser-local 2D plywood cut list optimizer with CSV/Excel import, grain locks, and a numbered Rip/Crosscut cut sequence. 
 
 > For the full list, see: **Calculator Resources**.
 
