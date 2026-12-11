@@ -231,6 +231,10 @@ Community‑recommended jig guides:
 
 * **CutList Optimizer** — nest parts, manage grain direction, minimize waste.
 
+### CNC & Laser
+
+* [ChipLoad Lab](https://chiploadlab.com) - Free, zero-signup CNC router feeds, speeds & chip load calculator (Imperial & Metric) for Baltic birch plywood, hardwood, MDF, cast acrylic, and LightBurn laser settings.
+
 > For the full list, see: **Calculator Resources**.
 
 ---
