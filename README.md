@@ -230,6 +230,7 @@ Community‑recommended jig guides:
 ### Optimization
 
 * **CutList Optimizer** — nest parts, manage grain direction, minimize waste.
+* **[CutListKit](https://cutlistkit.com/)** — browser-local 2D plywood and 1D linear cut list optimizer with fractional inches/mm, blade kerf, grain direction lock, and printable workshop PDFs.
 
 > For the full list, see: **Calculator Resources**.
 
