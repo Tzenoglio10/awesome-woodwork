@@ -230,6 +230,7 @@ Community‑recommended jig guides:
 ### Optimization
 
 * **CutList Optimizer** — nest parts, manage grain direction, minimize waste.
+* **[AnyPlan Plywood Cut Optimizer](https://anyplan.site/tools/plywood-cut-optimizer/)** — free browser-based plywood cut optimizer with saw kerf, grain direction, inch/millimeter toggle, and PDF export. Runs locally, no login.
 
 > For the full list, see: **Calculator Resources**.
 
