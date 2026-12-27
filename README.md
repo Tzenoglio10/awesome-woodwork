@@ -232,6 +232,8 @@ Community‑recommended jig guides:
 
 * **CutList Optimizer** — nest parts, manage grain direction, minimize waste.
 
+* **[HomeCostCalcPro](https://homecostcalcpro.com/)** — free calculators for estimating flooring, decking, paint, drywall, and other home-project material quantities and costs.
+
 > For the full list, see: **Calculator Resources**.
 
 ---
