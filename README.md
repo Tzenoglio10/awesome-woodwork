@@ -1,3 +1,4 @@
+
 # Awesome Woodworking Resources
 
 ![Banner Image](./img/handplane-banner.jpg)
@@ -230,6 +231,8 @@ Community‑recommended jig guides:
 ### Optimization
 
 * **CutList Optimizer** — nest parts, manage grain direction, minimize waste.
+
+* **[HomeCostCalcPro](https://homecostcalcpro.com/)** — free calculators for estimating flooring, decking, paint, drywall, and other home-project material quantities and costs.
 
 > For the full list, see: **Calculator Resources**.
 
