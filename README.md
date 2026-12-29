@@ -230,6 +230,7 @@ Community‑recommended jig guides:
 ### Optimization
 
 * **CutList Optimizer** — nest parts, manage grain direction, minimize waste.
+* **[RipTally](https://riptally.com/2d-sheet-optimizer)** — free browser-based 2D guillotine plywood cut list optimizer with exact fraction math, kerf allowance, grain direction lock, and printable cut diagrams (no account required).
 
 > For the full list, see: **Calculator Resources**.
 
