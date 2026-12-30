@@ -230,7 +230,7 @@ Community‑recommended jig guides:
 ### Optimization
 
 * **CutList Optimizer** — nest parts, manage grain direction, minimize waste.
-* **[CutLedger](https://cutledger.cora-huok.workers.dev/)** — compare board prices and reuse offcuts for straight cuts with saw kerf (metric, free, no account).
+* **[CutLedger](https://cutledger.cora-huok.workers.dev/)** — compare board prices and reuse offcuts for straight cuts with saw kerf (mm, feet and fractional inches). Includes [free cut sheets](https://cutledger.cora-huok.workers.dev/plans) for a bookcase, bench and storage rack.
 
 > For the full list, see: **Calculator Resources**.
 
